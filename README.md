@@ -1,5 +1,8 @@
 # 📊 AtliQ Hardware Sales Performance Dashboard
 
+## 🔗 Link to [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGZmZmQ1NTktZjlkYi00ZDliLWE3NjUtYjVjMTQyNDEyN2I2IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=36557d36d658b2f1f522)
+
+
 ## 🚨 Problem Statement
 AtliQ Hardware, a leading computer hardware supplier with offices across India, is facing challenges in sales tracking and performance insights in an increasingly competitive market.  
 The Sales Director, Bhavin Patel, currently depends on verbal updates and multiple Excel files submitted by regional managers. Unfortunately, these reports are often fragmented, biased, or overwhelming, making it difficult to gain a clear view of the company’s performance.
